@@ -1,0 +1,43 @@
+1:"$Sreact.fragment"
+2:"/ariya-demo/_next/static/chunks/2iwsiswya5h25.js"
+3:I[91532,["$2"],"default"]
+4:I[37532,["$2"],"default"]
+9:"/ariya-demo/_next/static/chunks/0j8e0zjktj_9-.js"
+a:I[15822,["$9"],"Player"]
+b:"/ariya-demo/_next/static/chunks/02u300ip7ukba.js"
+c:I[60912,["$9","$b"],""]
+13:I[44284,["$9","$b"],"Image"]
+1c:"ViewportBoundary"
+1d:I[35133,["$2"],"$1c"]
+1e:"MetadataBoundary"
+1f:I[35133,["$2"],"$1e"]
+20:"$Sreact.suspense"
+21:I[15290,["$2"],"IconMark"]
+:HL["/ariya-demo/_next/static/chunks/3-kenj93laou7.css","style"]
+6:X
+6:C
+7:X
+12:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","article",null,{"className":"detail","children":[["$","div",null,{"className":"detail-media","children":[["$","$L13","/ariya-demo/media/small-horse-1.jpg",{"src":"/ariya-demo/media/small-horse-1.jpg","width":584,"height":890,"alt":"Small horse","sizes":"(max-width: 800px) 100vw, 60vw","loading":"eager","placeholder":"blur","blurDataURL":"data:image/webp;base64,UklGRnQAAABXRUJQVlA4IGgAAABQAgCdASoLABAAA4BaJaQAD5Jwbmpmf1ahSwAA/XZRynCv/tX09PqTbEK+8HsPXJxm7EN1iFSvnlPW0Pu2thebdi2kPvFuoZq2OCbr1L8LHSFvcfkPKUaaQMz47gJNJgZrfk345QAAAA=="}]]}],["$","div",null,{"className":"detail-text","children":[["$","h1",null,{"children":"Small horse"}],[["$","p",null,{"className":"prose","children":"Placeholder text. Each flash is tattooed once."}],["$","dl",null,{"children":[["$","div",null,{"children":["$L14","$L15"]}],"$L16","$L17"]}],"$L18"]]}]]}],["$L19"],"$L1a"]}],"p":"$@1b","v":null,"s":"$7"}}]]
+10:[["children",{"s":{"n":"slug","t":"d","k":"small-horse","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@11","v":"$6","s":"$7"},"c":"$Q12"}]]
+e:[["children",{"s":"flash","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@f","v":"$6","s":"$7"},"c":"$Q10"}]]
+8:[["children",{"s":"(frontend)","h":112,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/ariya-demo/_next/static/chunks/3-kenj93laou7.css","precedence":"next"}],["$","script","script-0",{"src":"/ariya-demo/_next/static/chunks/0j8e0zjktj_9-.js","async":true}]],["$","html",null,{"lang":"en","className":"INtn4q_variable LSM7Ya_variable","children":["$","body",null,{"children":[["$","$La",null,{"playlists":[{"id":1,"title":"Studio","tracks":[{"id":3,"title":"Paper moth","artist":"Demo loop","src":"/ariya-demo/audio/paper-moth.m4a"},{"id":1,"title":"Slow bells","artist":"Demo loop","src":"/ariya-demo/audio/slow-bells.m4a"},{"id":4,"title":"Small hours","artist":"Demo loop","src":"/ariya-demo/audio/small-hours.m4a"}]},{"id":2,"title":"Incense","tracks":[{"id":2,"title":"Violet drone","artist":"Demo loop","src":"/ariya-demo/audio/violet-drone.m4a"},{"id":1,"title":"Slow bells","artist":"Demo loop","src":"/ariya-demo/audio/slow-bells.m4a"}]}]}],["$","header",null,{"className":"site-header","children":[["$","$Lc",null,{"href":"/","className":"logo","children":"Ariya"}],["$","nav",null,{"aria-label":"Main","children":[["$","$Lc",null,{"href":"/flash","children":"Flash"}],["$","$Lc",null,{"href":"/work","children":"Work"}],["$","$Lc",null,{"href":"/info","children":"Info"}],["$","$Lc",null,{"href":"/book","className":"nav-book","children":"Book"}]]}]]}],["$","main",null,{"children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[["$","div",null,{"className":"page narrow","children":[["$","h1",null,{"children":"Not found"}],["$","p",null,{"children":["This page does not exist, or it was removed. ",["$","$Lc",null,{"href":"/","children":"Back to the grid"}]]}]]}],[]]}]}],["$","footer",null,{"className":"site-footer","children":[["$","a",null,{"href":"https://www.instagram.com/","children":"Instagram"}],["$","a",null,{"href":"mailto:hello@example.com","children":"hello@example.com"}],[["$","$Lc","1",{"href":"/impressum","children":"Impressum"}],["$","$Lc","2",{"href":"/privacy-policy","children":"Privacy policy"}],["$","$Lc","3",{"href":"/cancellation-terms","children":"Cancellation terms"}]],["$","span",null,{"children":"Preview. Placeholder images: The Cleveland Museum of Art, CC0."}]]}]]}]}]]}],"p":"$@d","v":null,"s":"$7"},"c":"$Qe"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[null,["$","$L1d",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1f",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$20",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Small horse | Ariya"}],["$","meta","1",{"name":"description","content":"Tattoo flash, custom projects and handmade objects by Ariya."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"icon","href":"/ariya-demo/icon.svg"}],["$","$L21","4",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@22","v":null,"s":"$7"}},"a":"$@23","u":"$@24","b":"_uotnKUA2zOKG5bahDiam"}
+25:I[35133,["$2"],"OutletBoundary"]
+14:["$","dt",null,{"children":"Status"}]
+15:["$","dd",null,{"children":"Available"}]
+16:["$","div",null,{"children":[["$","dt",null,{"children":"Size"}],["$","dd",null,{"children":"14 to 18 cm"}]]}]
+17:["$","div",null,{"children":[["$","dt",null,{"children":"From"}],["$","dd",null,{"children":["€",340]}]]}]
+18:["$","$Lc",null,{"className":"button","href":"/book?flash=small-horse","children":"Book this flash"}]
+19:["$","script","script-0",{"src":"/ariya-demo/_next/static/chunks/02u300ip7ukba.js","async":true}]
+1a:["$","$L25",null,{"children":["$","$20",null,{"name":"Next.MetadataOutlet","children":"$@26"}]}]
+7:300
+26:null
+24:true
+7:C
+23:0
+11:"$undefined"
+f:"$undefined"
+d:"$undefined"
+5:"$undefined"
+22:"$undefined"
+1b:"$undefined"
